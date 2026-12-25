@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 1.7.0.mpp)",
-  "versionCode": 44,
-  "zipUrl": "https://github.com/landserlandsp/Hd/releases/download/44/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
+  "version": "v8.2.1.1030128190 (patches 1.8.0.mpp)",
+  "versionCode": 45,
+  "zipUrl": "https://github.com/landserlandsp/Hd/releases/download/45/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
   "changelog": "https://raw.githubusercontent.com/landserlandsp/Hd/update/build.md"
 }
